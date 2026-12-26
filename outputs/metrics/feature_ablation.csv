@@ -1,0 +1,7 @@
+Feature Set,Dimensions,Accuracy (%),F1-Score
+HOG Only,1764,93.29,0.9339
+LBP Only,20,89.94,0.8984
+GLCM Only,12,83.76,0.8321
+Color Histograms Only,192,93.56,0.9357
+Seg + Morph + Canny Only,4,91.62,0.9183
+All Combined (Unified),1992,95.06,0.9509

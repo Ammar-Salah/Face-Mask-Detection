@@ -1,0 +1,124 @@
+{
+  "best_model_name": "Random Forest",
+  "dataset_info": {
+    "mode": "kaggle",
+    "total_images": 7553,
+    "train_images": 5287,
+    "val_images": 1133,
+    "test_images": 1133,
+    "feature_dimensions": 1992,
+    "denoise_method": "gaussian",
+    "trained_at": "2026-12-17 17:30"
+  },
+  "test_results": {
+    "SVM": {
+      "accuracy": 0.9505736981465137,
+      "precision": 0.9328743545611016,
+      "recall": 0.9695885509838998,
+      "f1_score": 0.9508771929824561,
+      "confusion_matrix": [
+        [
+          535,
+          39
+        ],
+        [
+          17,
+          542
+        ]
+      ],
+      "total_ms_per_image": 57.62,
+      "estimated_fps": 17.4
+    },
+    "Random Forest": {
+      "accuracy": 0.9549867608120035,
+      "precision": 0.934931506849315,
+      "recall": 0.9767441860465116,
+      "f1_score": 0.9553805774278216,
+      "confusion_matrix": [
+        [
+          536,
+          38
+        ],
+        [
+          13,
+          546
+        ]
+      ],
+      "total_ms_per_image": 47.15,
+      "estimated_fps": 21.2
+    },
+    "K-NN": {
+      "accuracy": 0.9285083848190644,
+      "precision": 0.9543726235741445,
+      "recall": 0.8980322003577818,
+      "f1_score": 0.9253456221198156,
+      "confusion_matrix": [
+        [
+          550,
+          24
+        ],
+        [
+          57,
+          502
+        ]
+      ],
+      "total_ms_per_image": 49.85,
+      "estimated_fps": 20.1
+    }
+  },
+  "feature_ablation": {
+    "HOG Only": {
+      "n_features": 1764,
+      "accuracy": 0.9329214474845543,
+      "precision": 0.9086294416243654,
+      "recall": 0.960644007155635,
+      "f1_score": 0.9339130434782609
+    },
+    "LBP Only": {
+      "n_features": 20,
+      "accuracy": 0.8993821712268314,
+      "precision": 0.8952042628774423,
+      "recall": 0.9016100178890877,
+      "f1_score": 0.8983957219251337
+    },
+    "GLCM Only": {
+      "n_features": 12,
+      "accuracy": 0.8375992939099736,
+      "precision": 0.8491620111731844,
+      "recall": 0.815742397137746,
+      "f1_score": 0.8321167883211679
+    },
+    "Color Histograms Only": {
+      "n_features": 192,
+      "accuracy": 0.9355692850838482,
+      "precision": 0.921875,
+      "recall": 0.9499105545617174,
+      "f1_score": 0.9356828193832599
+    },
+    "Seg + Morph + Canny Only": {
+      "n_features": 4,
+      "accuracy": 0.9161518093556928,
+      "precision": 0.8841059602649006,
+      "recall": 0.9552772808586762,
+      "f1_score": 0.9183147033533964
+    },
+    "All Combined (Unified)": {
+      "n_features": 1992,
+      "accuracy": 0.9505736981465137,
+      "precision": 0.9328743545611016,
+      "recall": 0.9695885509838998,
+      "f1_score": 0.9508771929824561
+    }
+  },
+  "error_analysis": {
+    "total_test": 1133,
+    "total_errors": 51,
+    "condition_breakdown": {
+      "standard": {
+        "count": 1133,
+        "errors": 51,
+        "accuracy": 0.955
+      }
+    }
+  }
+}

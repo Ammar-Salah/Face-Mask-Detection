@@ -1,0 +1,4 @@
+Model,Accuracy (%),Precision (%),Recall (%),F1-Score,Time (ms/img),Est. FPS,Best
+SVM,95.06,93.29,96.96,0.9509,57.62,17.4,
+Random Forest,95.5,93.49,97.67,0.9554,47.15,21.2,YES
+K-NN,92.85,95.44,89.8,0.9253,49.85,20.1,
