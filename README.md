@@ -92,9 +92,9 @@ CV_Project/
 
 | # | Team Member | Academic ID | Role | Owned Modules |
 | :-: | :--- | :---: | :--- | :--- |
-| 1 | **Mohamed Abdelaziz Mohamed Abdelfattah** | `412400601` | Data Preparation & Preprocessing | `src/data_manager.py`, `src/preprocessing.py` |
-| 2 | **Omar Gomaa Omar Radwan** | `412400405` | Face Detection, Segmentation, Morphology & Edges | `src/segmentation.py` |
-| 3 | **Menna Ayman Gamil Mahmoud** | `412400740` | Feature Extraction (HOG, LBP, GLCM, Color) | `src/features.py` |
-| 4 | **Ammar Salah Ahmed Saleh** *(Leader)* | `412400394` | Model Training & Hyperparameter Tuning | `src/training.py`, `src/config.py` |
-| 5 | **Abdelrahman Ibrahim Attia** | `412400931` | Evaluation, Testing & Technical Documentation | `src/evaluation.py`, `docs/TECHNICAL_REPORT.md` |
-| 6 | **Sohaila Gomaa Abdelhalim Kotb** | `412400279` | Streamlit UI & System Integration | `app.py`, `src/inference.py` |
+| 1 | **Mohamed Abdelaziz Mohamed Abdelfattah** | Data Preparation & Preprocessing | `src/data_manager.py`, `src/preprocessing.py` |
+| 2 | **Omar Gomaa Omar Radwan** | Face Detection, Segmentation, Morphology & Edges | `src/segmentation.py` |
+| 3 | **Menna Ayman Gamil Mahmoud** | Feature Extraction (HOG, LBP, GLCM, Color) | `src/features.py` |
+| 4 | **Ammar Salah Ahmed Saleh** *(Leader)* | Model Training & Hyperparameter Tuning | `src/training.py`, `src/config.py` |
+| 5 | **Abdelrahman Ibrahim Attia** | Evaluation, Testing & Technical Documentation | `src/evaluation.py`, `docs/TECHNICAL_REPORT.md` |
+| 6 | **Sohaila Gomaa Abdelhalim Kotb** | Streamlit UI & System Integration | `app.py`, `src/inference.py` |
