@@ -90,8 +90,8 @@ CV_Project/
 └── outputs/                                    # Publication-Ready Figures & CSV/JSON Evaluation Reports
 ```
 
-| # | Team Member | Academic ID | Role | Owned Modules |
-| :-: | :--- | :---: | :--- | :--- |
+| # | Team Member | Role | Owned Modules |
+| :-: | :--- | :--- | :--- |
 | 1 | **Mohamed Abdelaziz Mohamed Abdelfattah** | Data Preparation & Preprocessing | `src/data_manager.py`, `src/preprocessing.py` |
 | 2 | **Omar Gomaa Omar Radwan** | Face Detection, Segmentation, Morphology & Edges | `src/segmentation.py` |
 | 3 | **Menna Ayman Gamil Mahmoud** | Feature Extraction (HOG, LBP, GLCM, Color) | `src/features.py` |
